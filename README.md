@@ -34,7 +34,7 @@ vikas = {
     "cgpa"      : 8.19,
     "location"  : "Erode, Tamil Nadu 🇮🇳",
     "shipped"   : "6+ live products (ML pipelines, REST APIs, full-stack UIs)",
-    "passion"   : ["AI", "Product Engineering", "Real-world Impact"]
+    "passion"   : ["AI", "Product Engineering","Data Processing", "Real-world Impact"]
 }
 ```
 
